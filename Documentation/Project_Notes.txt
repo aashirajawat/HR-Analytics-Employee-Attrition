@@ -1,0 +1,76 @@
+HR ANALYTICS – EMPLOYEE ATTRITION ANALYSIS
+
+1. PROJECT OVERVIEW
+
+This project analyzes employee attrition using an HR dataset containing 1,470 employee records. The objective is to understand workforce trends, identify factors associated with employee turnover, and present meaningful insights through an interactive Excel dashboard.
+
+2. BUSINESS OBJECTIVES
+
+- Analyze overall employee attrition.
+- Understand attrition across departments and job roles.
+- Examine the impact of overtime on employee turnover.
+- Explore attrition by tenure, income band, experience level, and age group.
+- Develop an interactive dashboard for HR decision-making.
+
+3. TOOLS AND TECHNOLOGIES
+
+- Microsoft Excel
+- Excel Tables
+- Excel Formulas
+- PivotTables
+- PivotCharts
+- Slicers
+- Data Visualization
+
+4. DATASET INFORMATION
+
+- Dataset: IBM HR Employee Attrition
+- Total Employees: 1,470
+- Total Columns: 35
+- Target Variable: Attrition (Yes/No)
+
+5. DATA ANALYSIS
+
+The analysis includes:
+
+- Department-wise attrition
+- Job role-wise attrition
+- Overtime impact analysis
+- Tenure-wise attrition
+- Income band-wise attrition
+- Experience level-wise attrition
+- Age group-wise attrition
+
+6. KEY PERFORMANCE INDICATORS
+
+- Total Employees: 1,470
+- Active Employees: 1,233
+- Employees Left: 237
+- Overall Attrition Rate: 16.12%
+
+7. DASHBOARD FEATURES
+
+- Four interactive KPI cards
+- Six PivotCharts
+- Seven PivotTables
+- Department slicer
+- Gender slicer
+- Job Role slicer
+- Interactive filtering
+
+8. KEY FINDINGS
+
+- Overall employee attrition rate is 16.12%.
+- The dashboard allows HR teams to explore employee turnover across different categories.
+- Interactive filters help identify workforce segments that may require retention strategies.
+
+9. PROJECT OUTCOME
+
+Developed an interactive Excel HR Analytics Dashboard to analyze employee attrition, understand workforce patterns, and support data-driven HR decisions.
+
+10. AUTHOR
+
+Created as a Data Analyst portfolio project.
+
+GitHub Repository:
+https://github.com/aashirajawat/HR-Analytics-Employee-Attrition
