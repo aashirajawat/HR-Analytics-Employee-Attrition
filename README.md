@@ -54,10 +54,3 @@ The overall employee attrition rate is 16.12%. The dashboard provides an interac
 ## Project Outcome
 Developed an interactive Excel HR Analytics Dashboard to analyze employee attrition and support data-driven workforce decisions.
 
-## Author
-Created as a Data Analyst Portfolio Project.
-
-## GitHub Repository
-
-[HR Analytics – Employee Attrition Analysis]
-(https://github.com/aashirajawat/HR-Analytics-Employee-Attrition)
