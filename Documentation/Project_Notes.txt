@@ -68,9 +68,3 @@ The analysis includes:
 
 Developed an interactive Excel HR Analytics Dashboard to analyze employee attrition, understand workforce patterns, and support data-driven HR decisions.
 
-10. AUTHOR
-
-Created as a Data Analyst portfolio project.
-
-GitHub Repository:
-https://github.com/aashirajawat/HR-Analytics-Employee-Attrition
